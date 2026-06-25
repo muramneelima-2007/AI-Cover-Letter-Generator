@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Cover Letter Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Cover Letter Generator</h1>
+            <p>Enter your details and generate a cover letter.</p>
+        </header>
+
+        <main class="main-box">
+            <section class="form-box">
+                <h2>Your Details</h2>
+
+                <form id="coverLetterForm">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+
+                    <label for="role">Job Role</label>
+                    <input type="text" id="role" placeholder="Example: Frontend Developer">
+
+                    <label for="company">Company Name</label>
+                    <input type="text" id="company" placeholder="Example: Google">
+
+                    <label for="skills">Skills</label>
+                    <textarea id="skills" rows="4" placeholder="Example: HTML, CSS, JavaScript"></textarea>
+                    <p class="small-text" id="skillsCount">0 characters</p>
+
+                    <div class="skill-buttons">
+                        <button type="button" data-skill="HTML">HTML</button>
+                        <button type="button" data-skill="CSS">CSS</button>
+                        <button type="button" data-skill="JavaScript">JavaScript</button>
+                        <button type="button" data-skill="Python">Python</button>
+                    </div>
+
+                    <label for="jobDescription">Job Description</label>
+                    <textarea id="jobDescription" rows="5" placeholder="Paste job description here"></textarea>
+                    <p class="small-text" id="descriptionCount">0 characters</p>
+
+                    <label for="tone">Tone</label>
+                    <select id="tone">
+                        <option>Professional</option>
+                        <option>Friendly</option>
+                        <option>Enthusiastic</option>
+                    </select>
+
+                    <button type="submit" id="generateBtn">
+                        <span>Generate Cover Letter</span>
+                    </button>
+                </form>
+            </section>
+
+            <section class="result-box">
+                <h2>Generated Letter</h2>
+                <div id="output">
+                    <p class="message">Your cover letter will appear here.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
